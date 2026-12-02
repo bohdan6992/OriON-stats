@@ -7,15 +7,15 @@
   "min_days": 5,
   "value_col": "gap_div",
   "data_source": "datum",
-  "tickers_universe": 5364,
-  "gap_rows": 3622512,
-  "report_rows": 48223,
-  "pairs": 1655840,
-  "pairs_ok": 1654623,
-  "tickers_with_corr": 4147,
+  "tickers_universe": 5358,
+  "gap_rows": 3623677,
+  "report_rows": 48165,
+  "pairs": 1653247,
+  "pairs_ok": 1652031,
+  "tickers_with_corr": 4142,
   "min_abs_corr": 0.5,
-  "pairs_written": 242573,
-  "tickers_written": 4145,
+  "pairs_written": 241968,
+  "tickers_written": 4140,
   "lvl2_count": 20,
   "fetch_failures": {
     "reports": 0,
@@ -27,5 +27,5 @@
     "correlation"
   ],
   "pairs_direction": "correlation measured on the report days of `ticker`; not symmetric",
-  "generated_at_utc": "2026-12-02T03:03:51Z"
+  "generated_at_utc": "2026-12-02T22:01:03Z"
 }
