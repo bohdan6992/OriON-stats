@@ -1,13 +1,13 @@
 # OriON Daily Status
 
-- Updated (UTC): **2026-12-06T19:13:47Z**
+- Updated (UTC): **2026-12-07T21:52:12Z**
 - Host: **DESKTOP-AIAN4TG**
 
 ## Run
 - phase: **finished**
 - notebook: `QUARTERLY`
-- started: `2026-12-06T19:07:35Z`
-- elapsed: **20745.5s**
+- started: `2026-12-07T21:45:56Z`
+- elapsed: **24500.6s**
 - out notebook: `C:\datum-api-examples-main\OriOn\status\last_QUARTERLY_out.ipynb`
 - out notebook size: `66219`
 
@@ -31,7 +31,7 @@
 - final: `C:\datum-api-examples-main\OriOn\CRACEN\final.parquet`
 
 ## Strategies
-- ❌ **VWAPBounce** (7s) — Input Notebook:  C:\datum-api-examples-main\OriOn\STRATEGIES\notebooks\VWAPBounce.ipynb
+- ❌ **VWAPBounce** (9s) — Input Notebook:  C:\datum-api-examples-main\OriOn\STRATEGIES\notebooks\VWAPBounce.ipynb
 Output Notebook: C:\datum-api-examples-main\OriOn\status\last_VWAPBounce_out.ipynb
 C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
   validate(nb)
@@ -39,11 +39,11 @@ C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\nbformat\__init__.py:96
 Executing:   0%|          | 0/9 [00:00<?, ?cell/s]WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.
 Executing notebook with kernel: python3
 
-Executing:  11%|#1        | 1/9 [00:02<00:17,  2.23s/cell]
-Executing:  22%|##2       | 2/9 [00:03<00:12,  1.76s/cell]
-Executing:  44%|####4     | 4/9 [00:03<00:03,  1.41cell/s]
-Executing:  56%|#####5    | 5/9 [00:04<00:02,  1.65cell/s]
-Executing:  56%|#####5    | 5/9 [00:04<00:03,  1.13cell/s]
+Executing:  11%|#1        | 1/9 [00:02<00:16,  2.07s/cell]
+Executing:  22%|##2       | 2/9 [00:02<00:08,  1.28s/cell]
+Executing:  44%|####4     | 4/9 [00:02<00:02,  1.94cell/s]
+Executing:  56%|#####5    | 5/9 [00:03<00:01,  2.04cell/s]
+Executing:  56%|#####5    | 5/9 [00:06<00:05,  1.36s/cell]
 Traceback (most recent call last):
   File "C:\Program Files\Python38\lib\runpy.py", line 194, in _run_module_as_main
     return _run_code(code, main_globals, None,
@@ -58,20 +58,20 @@ Traceback (most recent call last):
   File "C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\click\core.py", line 1443, in invoke
     return ctx.invoke(self.callback, **ctx.params)
   File "C:\datum-api-examples-main\OriOn
-- ✅ **ARB•FADE** (5781s)
-- ✅ **ARB•RIDE** (5855s)
-- ✅ **PairFlux** (5982s)
-- ✅ **OPG•fade** (983s)
-- ✅ **CLO•reversal** (1558s)
-- ✅ **CLO•continuum** (1573s)
-- ✅ **STRETCH•FADE** (856s)
-- ✅ **STRETCH•RIDE** (860s)
-- ✅ **OPG•continuum** (965s)
-- ✅ **OPG•reversal** (926s)
-- ✅ **PullBack** (555s)
-- ✅ **LAUNCH•EVENING** (373s)
-- ✅ **OPG•ride** (953s)
-- ✅ **SectorCorr** (433s)
-- ✅ **MARKET-regime** (18s)
-- ✅ **LAUNCH•MORNING** (245s)
-- ✅ **QUARTERLY** (373s)
+- ✅ **ARB•FADE** (7405s)
+- ✅ **ARB•RIDE** (7458s)
+- ✅ **PairFlux** (7665s)
+- ✅ **OPG•fade** (1114s)
+- ✅ **CLO•continuum** (1751s)
+- ✅ **CLO•reversal** (1740s)
+- ✅ **OPG•continuum** (977s)
+- ✅ **OPG•reversal** (935s)
+- ✅ **OPG•ride** (983s)
+- ✅ **STRETCH•RIDE** (890s)
+- ✅ **PullBack** (573s)
+- ✅ **STRETCH•FADE** (887s)
+- ✅ **SectorCorr** (455s)
+- ✅ **LAUNCH•EVENING** (388s)
+- ✅ **MARKET-regime** (19s)
+- ✅ **LAUNCH•MORNING** (247s)
+- ✅ **QUARTERLY** (377s)
