@@ -1,13 +1,13 @@
 # OriON Daily Status
 
-- Updated (UTC): **2026-12-07T21:52:12Z**
+- Updated (UTC): **2026-12-08T21:01:05Z**
 - Host: **DESKTOP-AIAN4TG**
 
 ## Run
 - phase: **finished**
 - notebook: `QUARTERLY`
-- started: `2026-12-07T21:45:56Z`
-- elapsed: **24500.6s**
+- started: `2026-12-08T20:53:24Z`
+- elapsed: **21661.6s**
 - out notebook: `C:\datum-api-examples-main\OriOn\status\last_QUARTERLY_out.ipynb`
 - out notebook size: `66219`
 
@@ -31,7 +31,7 @@
 - final: `C:\datum-api-examples-main\OriOn\CRACEN\final.parquet`
 
 ## Strategies
-- ❌ **VWAPBounce** (9s) — Input Notebook:  C:\datum-api-examples-main\OriOn\STRATEGIES\notebooks\VWAPBounce.ipynb
+- ❌ **VWAPBounce** (7s) — Input Notebook:  C:\datum-api-examples-main\OriOn\STRATEGIES\notebooks\VWAPBounce.ipynb
 Output Notebook: C:\datum-api-examples-main\OriOn\status\last_VWAPBounce_out.ipynb
 C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\nbformat\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
   validate(nb)
@@ -39,11 +39,11 @@ C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\nbformat\__init__.py:96
 Executing:   0%|          | 0/9 [00:00<?, ?cell/s]WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.
 Executing notebook with kernel: python3
 
-Executing:  11%|#1        | 1/9 [00:02<00:16,  2.07s/cell]
-Executing:  22%|##2       | 2/9 [00:02<00:08,  1.28s/cell]
-Executing:  44%|####4     | 4/9 [00:02<00:02,  1.94cell/s]
-Executing:  56%|#####5    | 5/9 [00:03<00:01,  2.04cell/s]
-Executing:  56%|#####5    | 5/9 [00:06<00:05,  1.36s/cell]
+Executing:  11%|#1        | 1/9 [00:02<00:17,  2.22s/cell]
+Executing:  22%|##2       | 2/9 [00:02<00:09,  1.37s/cell]
+Executing:  56%|#####5    | 5/9 [00:03<00:02,  1.97cell/s]Assertion failed: Connection reset by peer [10054] (C:\Users\runneradmin\AppData\Local\Temp\tmpeasux9pb\build\_deps\bundled_libzmq-src\src\signaler.cpp:345)
+
+Executing:  56%|#####5    | 5/9 [00:04<00:03,  1.06cell/s]
 Traceback (most recent call last):
   File "C:\Program Files\Python38\lib\runpy.py", line 194, in _run_module_as_main
     return _run_code(code, main_globals, None,
@@ -55,23 +55,21 @@ Traceback (most recent call last):
     return self.main(*args, **kwargs)
   File "C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\click\core.py", line 1082, in main
     rv = self.invoke(ctx)
-  File "C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\click\core.py", line 1443, in invoke
-    return ctx.invoke(self.callback, **ctx.params)
-  File "C:\datum-api-examples-main\OriOn
-- ✅ **ARB•FADE** (7405s)
-- ✅ **ARB•RIDE** (7458s)
-- ✅ **PairFlux** (7665s)
-- ✅ **OPG•fade** (1114s)
-- ✅ **CLO•continuum** (1751s)
-- ✅ **CLO•reversal** (1740s)
-- ✅ **OPG•continuum** (977s)
-- ✅ **OPG•reversal** (935s)
-- ✅ **OPG•ride** (983s)
-- ✅ **STRETCH•RIDE** (890s)
-- ✅ **PullBack** (573s)
-- ✅ **STRETCH•FADE** (887s)
-- ✅ **SectorCorr** (455s)
-- ✅ **LAUNCH•EVENING** (388s)
-- ✅ **MARKET-regime** (19s)
-- ✅ **LAUNCH•MORNING** (247s)
-- ✅ **QUARTERLY** (377s)
+  File "C:\datum-api-examples-main\OriOn\.venv\lib\site-packages\click\core.py", line 1443, in 
+- ✅ **ARB•FADE** (7321s)
+- ✅ **ARB•RIDE** (7350s)
+- ✅ **PairFlux** (7495s)
+- ✅ **OPG•fade** (1088s)
+- ✅ **CLO•continuum** (1763s)
+- ✅ **CLO•reversal** (1755s)
+- ✅ **OPG•ride** (1082s)
+- ✅ **OPG•reversal** (1042s)
+- ✅ **OPG•continuum** (1087s)
+- ✅ **STRETCH•RIDE** (989s)
+- ✅ **PullBack** (631s)
+- ✅ **STRETCH•FADE** (989s)
+- ✅ **SectorCorr** (591s)
+- ✅ **LAUNCH•EVENING** (437s)
+- ✅ **MARKET-regime** (20s)
+- ✅ **LAUNCH•MORNING** (301s)
+- ✅ **QUARTERLY** (462s)
