@@ -7,32 +7,32 @@
   ],
   "k_sigma": 0.5,
   "sigma_pct": {
-   "SPY": 0.697514,
-   "QQQ": 0.994274
+   "SPY": 0.69817,
+   "QQQ": 0.99461
   },
   "band_pct": {
-   "SPY": 0.348757,
-   "QQQ": 0.497137
+   "SPY": 0.349085,
+   "QQQ": 0.497305
   },
   "rule": "UP when BOTH clear +k*sigma, DOWN when BOTH clear -k*sigma, FLAT when BOTH are inside the band, MIXED when they disagree, UNKNOWN when either has no usable print. UNKNOWN is not FLAT.",
   "reference": "Stack% at 09:30 read as-is: prev_close rolls at 16:01, so at the open it IS the previous regular-session close and Stack% is already the 16:00 -> 09:30 move. No subtraction.",
   "keyed_by": "the SESSION the window ends in - the label needs no offset on the consumer side",
   "alt_window": "16:00 -> 00:00, in labels_to_midnight, keyed the same way; use it for a class that TRADES 21:00 -> 09:30, where the main label would overlap the trade's own window",
   "alt_sigma_pct": {
-   "SPY": 0.531278,
-   "QQQ": 0.711539
+   "SPY": 0.551067,
+   "QQQ": 0.734565
   },
-  "days": 480,
+  "days": 481,
   "counts": {
-   "DOWN": 87,
+   "DOWN": 88,
    "UP": 104,
    "FLAT": 226,
    "MIXED": 63
   },
   "counts_to_midnight": {
    "UNKNOWN": 106,
-   "UP": 57,
-   "FLAT": 200,
+   "UP": 55,
+   "FLAT": 203,
    "MIXED": 69,
    "DOWN": 48
   },
@@ -518,7 +518,8 @@
   "2026-12-04": "DOWN",
   "2026-12-07": "DOWN",
   "2026-12-08": "FLAT",
-  "2026-12-09": "FLAT"
+  "2026-12-09": "FLAT",
+  "2026-12-10": "DOWN"
  },
  "labels_to_midnight": {
   "2025-01-13": "UNKNOWN",
@@ -546,7 +547,7 @@
   "2025-02-13": "MIXED",
   "2025-02-14": "MIXED",
   "2025-02-18": "UNKNOWN",
-  "2025-02-19": "MIXED",
+  "2025-02-19": "FLAT",
   "2025-02-20": "MIXED",
   "2025-02-21": "DOWN",
   "2025-02-24": "UNKNOWN",
@@ -610,7 +611,7 @@
   "2025-05-16": "FLAT",
   "2025-05-19": "UNKNOWN",
   "2025-05-20": "FLAT",
-  "2025-05-21": "MIXED",
+  "2025-05-21": "FLAT",
   "2025-05-22": "FLAT",
   "2025-05-23": "FLAT",
   "2025-05-27": "UNKNOWN",
@@ -713,7 +714,7 @@
   "2025-10-14": "FLAT",
   "2025-10-15": "FLAT",
   "2025-10-16": "MIXED",
-  "2025-10-17": "DOWN",
+  "2025-10-17": "MIXED",
   "2025-10-20": "UNKNOWN",
   "2025-10-21": "FLAT",
   "2025-10-22": "FLAT",
@@ -782,7 +783,7 @@
   "2026-01-23": "FLAT",
   "2026-01-26": "UNKNOWN",
   "2026-01-27": "UP",
-  "2026-01-28": "UP",
+  "2026-01-28": "MIXED",
   "2026-01-29": "FLAT",
   "2026-01-30": "DOWN",
   "2026-02-02": "UNKNOWN",
@@ -800,7 +801,7 @@
   "2026-02-19": "FLAT",
   "2026-02-20": "FLAT",
   "2026-02-23": "UNKNOWN",
-  "2026-02-24": "UP",
+  "2026-02-24": "MIXED",
   "2026-02-25": "FLAT",
   "2026-02-26": "FLAT",
   "2026-02-27": "MIXED",
@@ -889,7 +890,7 @@
   "2026-06-29": "UNKNOWN",
   "2026-06-30": "FLAT",
   "2026-07-01": "FLAT",
-  "2026-07-02": "MIXED",
+  "2026-07-02": "FLAT",
   "2026-07-06": "UNKNOWN",
   "2026-07-07": "MIXED",
   "2026-07-08": "FLAT",
@@ -1000,6 +1001,7 @@
   "2026-12-04": "DOWN",
   "2026-12-07": "UNKNOWN",
   "2026-12-08": "UP",
-  "2026-12-09": "DOWN"
+  "2026-12-09": "DOWN",
+  "2026-12-10": "DOWN"
  }
 }
