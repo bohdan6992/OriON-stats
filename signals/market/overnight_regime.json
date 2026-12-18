@@ -7,20 +7,20 @@
   ],
   "k_sigma": 0.5,
   "sigma_pct": {
-   "SPY": 0.694744,
-   "QQQ": 0.992805
+   "SPY": 0.695914,
+   "QQQ": 0.992585
   },
   "band_pct": {
-   "SPY": 0.347372,
-   "QQQ": 0.496402
+   "SPY": 0.347957,
+   "QQQ": 0.496292
   },
   "rule": "UP when BOTH clear +k*sigma, DOWN when BOTH clear -k*sigma, FLAT when BOTH are inside the band, MIXED when they disagree, UNKNOWN when either has no usable print. UNKNOWN is not FLAT.",
   "reference": "Stack% at 09:30 read as-is: prev_close rolls at 16:01, so at the open it IS the previous regular-session close and Stack% is already the 16:00 -> 09:30 move. No subtraction.",
   "keyed_by": "the SESSION the window ends in - the label needs no offset on the consumer side",
   "alt_window": "16:00 -> 00:00, in labels_to_midnight, keyed the same way; use it for a class that TRADES 21:00 -> 09:30, where the main label would overlap the trade's own window",
   "alt_sigma_pct": {
-   "SPY": 0.538277,
-   "QQQ": 0.72738
+   "SPY": 0.545229,
+   "QQQ": 0.732401
   },
   "days": 481,
   "counts": {
@@ -30,8 +30,8 @@
    "MIXED": 63
   },
   "counts_to_midnight": {
-   "UNKNOWN": 107,
-   "UP": 56,
+   "UNKNOWN": 106,
+   "UP": 57,
    "FLAT": 201,
    "MIXED": 69,
    "DOWN": 48
@@ -39,7 +39,6 @@
   "source": "final.parquet"
  },
  "labels": {
-  "2025-01-17": "UP",
   "2025-01-21": "UP",
   "2025-01-22": "UP",
   "2025-01-23": "FLAT",
@@ -519,10 +518,10 @@
   "2026-12-11": "FLAT",
   "2026-12-14": "FLAT",
   "2026-12-15": "UP",
-  "2026-12-16": "UP"
+  "2026-12-16": "UP",
+  "2026-12-17": "UP"
  },
  "labels_to_midnight": {
-  "2025-01-17": "UNKNOWN",
   "2025-01-21": "UNKNOWN",
   "2025-01-22": "UP",
   "2025-01-23": "FLAT",
@@ -1002,6 +1001,7 @@
   "2026-12-11": "MIXED",
   "2026-12-14": "UNKNOWN",
   "2026-12-15": "UP",
-  "2026-12-16": "UP"
+  "2026-12-16": "UP",
+  "2026-12-17": "UP"
  }
 }
