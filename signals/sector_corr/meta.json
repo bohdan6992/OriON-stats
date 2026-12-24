@@ -1,21 +1,21 @@
 {
   "strategy": "sector_corr",
-  "run_date": "2026-12-23",
-  "start_date": "2023-12-23",
-  "end_date": "2026-12-23",
+  "run_date": "2026-12-24",
+  "start_date": "2023-12-24",
+  "end_date": "2026-12-24",
   "lookback_years": 3,
   "min_days": 5,
   "value_col": "gap_div",
   "data_source": "datum",
   "tickers_universe": 5339,
-  "gap_rows": 3617095,
-  "report_rows": 47928,
-  "pairs": 1631632,
-  "pairs_ok": 1630413,
-  "tickers_with_corr": 4120,
+  "gap_rows": 3622008,
+  "report_rows": 47894,
+  "pairs": 1632220,
+  "pairs_ok": 1630997,
+  "tickers_with_corr": 4116,
   "min_abs_corr": 0.5,
-  "pairs_written": 239075,
-  "tickers_written": 4118,
+  "pairs_written": 239107,
+  "tickers_written": 4114,
   "lvl2_count": 20,
   "fetch_failures": {
     "reports": 0,
@@ -27,5 +27,5 @@
     "correlation"
   ],
   "pairs_direction": "correlation measured on the report days of `ticker`; not symmetric",
-  "generated_at_utc": "2026-12-23T21:30:00Z"
+  "generated_at_utc": "2026-12-24T20:51:56Z"
 }

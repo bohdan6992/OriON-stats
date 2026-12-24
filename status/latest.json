@@ -1,6 +1,6 @@
 {
   "job": "OriON daily",
-  "updated_at_utc": "2026-12-23T21:37:46Z",
+  "updated_at_utc": "2026-12-24T20:56:58Z",
   "host": "DESKTOP-AIAN4TG",
   "github": {
     "strategies_repo": "https://github.com/bohdan6992/OriON-strategies.git",
@@ -30,100 +30,100 @@
   "strategies": {
     "VWAPBounce": {
       "ok": false,
-      "duration_sec": 7.455495119094849,
-      "error": "Input Notebook:  C:\\datum-api-examples-main\\OriOn\\STRATEGIES\\notebooks\\VWAPBounce.ipynb\nOutput Notebook: C:\\datum-api-examples-main\\OriOn\\status\\last_VWAPBounce_out.ipynb\nC:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\nbformat\\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n  validate(nb)\n\nExecuting:   0%|          | 0/9 [00:00<?, ?cell/s]WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nExecuting notebook with kernel: python3\n\nExecuting:  11%|#1        | 1/9 [00:02<00:17,  2.15s/cell]\nExecuting:  22%|##2       | 2/9 [00:02<00:09,  1.30s/cell]\nExecuting:  56%|#####5    | 5/9 [00:03<00:01,  2.06cell/s]Assertion failed: Socket operation on non-socket [10038] (C:\\Users\\runneradmin\\AppData\\Local\\Temp\\tmpeasux9pb\\build\\_deps\\bundled_libzmq-src\\src\\signaler.cpp:345)\n\nExecuting:  56%|#####5    | 5/9 [00:04<00:03,  1.10cell/s]\nTraceback (most recent call last):\n  File \"C:\\Program Files\\Python38\\lib\\runpy.py\", line 194, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"C:\\Program Files\\Python38\\lib\\runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\papermill\\__main__.py\", line 4, in <module>\n    papermill()\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 1161, in __call__\n    return self.main(*args, **kwargs)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 1082, in main\n    rv = self.invoke(ctx)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 144"
+      "duration_sec": 9.66139841079712,
+      "error": "Input Notebook:  C:\\datum-api-examples-main\\OriOn\\STRATEGIES\\notebooks\\VWAPBounce.ipynb\nOutput Notebook: C:\\datum-api-examples-main\\OriOn\\status\\last_VWAPBounce_out.ipynb\nC:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\nbformat\\__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n  validate(nb)\n\nExecuting:   0%|          | 0/9 [00:00<?, ?cell/s]WARNING: Insecure writes have been enabled via environment variable 'JUPYTER_ALLOW_INSECURE_WRITES'! If this is not intended, remove the variable or set its value to 'False'.\nExecuting notebook with kernel: python3\n\nExecuting:  11%|#1        | 1/9 [00:02<00:17,  2.25s/cell]\nExecuting:  22%|##2       | 2/9 [00:02<00:09,  1.34s/cell]\nExecuting:  56%|#####5    | 5/9 [00:03<00:02,  1.97cell/s]\nExecuting:  56%|#####5    | 5/9 [00:06<00:05,  1.40s/cell]\nTraceback (most recent call last):\n  File \"C:\\Program Files\\Python38\\lib\\runpy.py\", line 194, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"C:\\Program Files\\Python38\\lib\\runpy.py\", line 87, in _run_code\n    exec(code, run_globals)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\papermill\\__main__.py\", line 4, in <module>\n    papermill()\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 1161, in __call__\n    return self.main(*args, **kwargs)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 1082, in main\n    rv = self.invoke(ctx)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 1443, in invoke\n    return ctx.invoke(self.callback, **ctx.params)\n  File \"C:\\datum-api-examples-main\\OriOn\\.venv\\lib\\site-packages\\click\\core.py\", line 788, in invok"
     },
     "ARB•FADE": {
       "ok": true,
-      "duration_sec": 8310.440868377686
+      "duration_sec": 6915.6448385715485
     },
     "ARB•RIDE": {
       "ok": true,
-      "duration_sec": 8403.931879281998
+      "duration_sec": 7008.1897752285
     },
     "PairFlux": {
       "ok": true,
-      "duration_sec": 8907.664791345596
+      "duration_sec": 7501.147989034653
     },
     "OPG•reversal": {
       "ok": true,
-      "duration_sec": 1240.793890953064
+      "duration_sec": 1049.9678926467896
     },
     "CLO•continuum": {
       "ok": true,
-      "duration_sec": 2027.0797657966614
+      "duration_sec": 1712.6813077926636
     },
     "CLO•reversal": {
       "ok": true,
-      "duration_sec": 2003.5288128852844
+      "duration_sec": 1696.5026242733002
     },
     "OPG•fade": {
       "ok": true,
-      "duration_sec": 1221.4543356895447
+      "duration_sec": 1046.998616695404
     },
     "OPG•continuum": {
       "ok": true,
-      "duration_sec": 1211.3152990341187
+      "duration_sec": 1037.0655460357666
     },
     "OPG•ride": {
       "ok": true,
-      "duration_sec": 1208.7529320716858
+      "duration_sec": 1034.9160199165344
     },
     "STRETCH•FADE": {
       "ok": true,
-      "duration_sec": 1027.6185700893402
+      "duration_sec": 939.7794976234436
     },
     "STRETCH•RIDE": {
       "ok": true,
-      "duration_sec": 1024.9475333690643
+      "duration_sec": 929.8258180618286
     },
     "OPG•RESIST": {
       "ok": true,
-      "duration_sec": 980.4475095272064
-    },
-    "QUARTERLY": {
-      "ok": true,
-      "duration_sec": 445.20362305641174
-    },
-    "PullBack": {
-      "ok": true,
-      "duration_sec": 629.3661978244781
-    },
-    "SectorCorr": {
-      "ok": true,
-      "duration_sec": 477.88862776756287
-    },
-    "OPG•COLISION": {
-      "ok": true,
-      "duration_sec": 342.8445839881897
-    },
-    "LAUNCH•MORNING": {
-      "ok": true,
-      "duration_sec": 402.48200488090515
-    },
-    "MARKET-regime": {
-      "ok": true,
-      "duration_sec": 20.185144901275635
+      "duration_sec": 901.3593337535858
     },
     "LAUNCH•EVENING": {
       "ok": true,
-      "duration_sec": 510.5096127986908
+      "duration_sec": 410.43361139297485
+    },
+    "PullBack": {
+      "ok": true,
+      "duration_sec": 600.5778708457947
+    },
+    "SectorCorr": {
+      "ok": true,
+      "duration_sec": 559.3287994861603
+    },
+    "OPG•COLISION": {
+      "ok": true,
+      "duration_sec": 277.6701183319092
+    },
+    "LAUNCH•MORNING": {
+      "ok": true,
+      "duration_sec": 347.376336812973
+    },
+    "MARKET-regime": {
+      "ok": true,
+      "duration_sec": 16.401061058044434
+    },
+    "QUARTERLY": {
+      "ok": true,
+      "duration_sec": 483.6391558647156
     }
   },
   "durations_sec": {
-    "cracen": 10324.158030509949,
-    "total": 23864.406944990158
+    "cracen": 9913.590551376343,
+    "total": 21416.453000307083
   },
   "fatal_error": null,
   "run": {
     "phase": "finished",
-    "current_notebook": "LAUNCH•EVENING",
-    "started_at_utc": "2026-12-23T21:29:17Z",
-    "elapsed_sec": 23864.4,
+    "current_notebook": "QUARTERLY",
+    "started_at_utc": "2026-12-24T20:48:56Z",
+    "elapsed_sec": 21416.5,
     "last_output": "",
-    "out_notebook": "C:\\datum-api-examples-main\\OriOn\\status\\last_LAUNCH•EVENING_out.ipynb",
-    "out_notebook_size": 35292,
-    "out_notebook_mtime_utc": "2026-12-23T21:37:46Z"
+    "out_notebook": "C:\\datum-api-examples-main\\OriOn\\status\\last_QUARTERLY_out.ipynb",
+    "out_notebook_size": 66218,
+    "out_notebook_mtime_utc": "2026-12-24T20:56:58Z"
   },
   "active": {}
 }
