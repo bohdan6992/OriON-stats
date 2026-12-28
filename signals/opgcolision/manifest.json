@@ -2,10 +2,8 @@
  "spy_proxies": [
   "AAPE",
   "AAPU",
-  "AAPW",
   "AAPX",
   "ACCL",
-  "ACES",
   "ACWI",
   "ADUR",
   "ADX",
@@ -17,11 +15,11 @@
   "AMZW",
   "AMZY",
   "AMZZ",
+  "ANL",
   "AOA",
   "AOR",
   "APG",
   "APPX",
-  "ARKG",
   "ASC",
   "ASG",
   "AVUS",
@@ -39,13 +37,13 @@
   "BLBD",
   "BLCR",
   "BLNK",
-  "BMHL"
+  "BMHL",
+  "BOAT",
+  "BTBD"
  ],
- "data_through": "2026-12-23",
- "next_session": "2026-12-24",
+ "data_through": "2026-12-24",
+ "next_session": "2026-12-25",
  "files": {
-  "params_2026-01-07.csv.gz": "abc3b7afb033a6773fab1b8069c7791f5d3b7b29",
-  "params_2026-01-08.csv.gz": "ff0580ce3d21a79429bef7215ab53a59db4eaf84",
   "params_2026-01-09.csv.gz": "8129c8a6535d9b0f481a55b0eed5f6383fe68aa4",
   "params_2026-01-12.csv.gz": "7460fce83ed2f203f89504efa5cfbcd5023f113c",
   "params_2026-01-13.csv.gz": "9c383f7d085215d0758cd57c8d9d148343504b93",
@@ -285,8 +283,9 @@
   "params_2026-12-17.csv.gz": "2eff55f9c90347b6f0ee767dc6b1b50868cd713c",
   "params_2026-12-18.csv.gz": "8878e6722b3d9630ce09cc77d33e684de3d79bca",
   "params_2026-12-21.csv.gz": "52be2d680d5acf50fd7abadc9223380a033f0afe",
-  "params_2026-12-22.csv.gz": "c9bca42287e482163880448d95ff7aafa2e70896",
-  "params_2026-12-23.csv.gz": "416e7e26bc0a98fdc0e85a2a1b2f574fff8a059d",
-  "params_2026-12-24.csv.gz": "442eda8474522d6928ddf48f47737b08136d08ec"
+  "params_2026-12-22.csv.gz": "a78493d8e2b61130b0821635dfb1370edfd261a5",
+  "params_2026-12-23.csv.gz": "b4fe54abecbac7f78b10e2b3da6589e0eff25c3f",
+  "params_2026-12-24.csv.gz": "55358e472bd643411e90bf35112dd21705dd1f1d",
+  "params_2026-12-25.csv.gz": "19fb96c69839ff3d568b49d6ea7b3f16b82ea44b"
  }
 }
