@@ -35,16 +35,15 @@
   "BKLC",
   "BKLN",
   "BLBD",
-  "BLCR",
   "BLNK",
   "BMHL",
   "BOAT",
-  "BTBD"
+  "BTBD",
+  "BTCS"
  ],
- "data_through": "2026-12-24",
- "next_session": "2026-12-25",
+ "data_through": "2026-12-28",
+ "next_session": "2026-12-29",
  "files": {
-  "params_2026-01-09.csv.gz": "8129c8a6535d9b0f481a55b0eed5f6383fe68aa4",
   "params_2026-01-12.csv.gz": "7460fce83ed2f203f89504efa5cfbcd5023f113c",
   "params_2026-01-13.csv.gz": "9c383f7d085215d0758cd57c8d9d148343504b93",
   "params_2026-01-14.csv.gz": "90c23ef8ff43a6bbc05d3936e2fa1120bc29abf7",
@@ -284,8 +283,9 @@
   "params_2026-12-18.csv.gz": "8878e6722b3d9630ce09cc77d33e684de3d79bca",
   "params_2026-12-21.csv.gz": "52be2d680d5acf50fd7abadc9223380a033f0afe",
   "params_2026-12-22.csv.gz": "a78493d8e2b61130b0821635dfb1370edfd261a5",
-  "params_2026-12-23.csv.gz": "b4fe54abecbac7f78b10e2b3da6589e0eff25c3f",
-  "params_2026-12-24.csv.gz": "55358e472bd643411e90bf35112dd21705dd1f1d",
-  "params_2026-12-25.csv.gz": "19fb96c69839ff3d568b49d6ea7b3f16b82ea44b"
+  "params_2026-12-23.csv.gz": "2d962c79a4abe69f8ea5c206aae297722b2e7f4a",
+  "params_2026-12-24.csv.gz": "de1c5593c82ba3142d28959434eea974229a49cf",
+  "params_2026-12-28.csv.gz": "bfb4ac2a1c2c5068f90d0d65787668da66a120b3",
+  "params_2026-12-29.csv.gz": "4f2eb64de49fbb743f32298906a6f206ee084cf2"
  }
 }
