@@ -41,10 +41,9 @@
   "BTBD",
   "BTCS"
  ],
- "data_through": "2026-12-28",
- "next_session": "2026-12-29",
+ "data_through": "2026-12-29",
+ "next_session": "2026-12-30",
  "files": {
-  "params_2026-01-12.csv.gz": "7460fce83ed2f203f89504efa5cfbcd5023f113c",
   "params_2026-01-13.csv.gz": "9c383f7d085215d0758cd57c8d9d148343504b93",
   "params_2026-01-14.csv.gz": "90c23ef8ff43a6bbc05d3936e2fa1120bc29abf7",
   "params_2026-01-15.csv.gz": "2dc02357b9a9d15f8f8389302ed8c3f49bc49d40",
@@ -284,8 +283,9 @@
   "params_2026-12-21.csv.gz": "52be2d680d5acf50fd7abadc9223380a033f0afe",
   "params_2026-12-22.csv.gz": "a78493d8e2b61130b0821635dfb1370edfd261a5",
   "params_2026-12-23.csv.gz": "2d962c79a4abe69f8ea5c206aae297722b2e7f4a",
-  "params_2026-12-24.csv.gz": "de1c5593c82ba3142d28959434eea974229a49cf",
-  "params_2026-12-28.csv.gz": "bfb4ac2a1c2c5068f90d0d65787668da66a120b3",
-  "params_2026-12-29.csv.gz": "4f2eb64de49fbb743f32298906a6f206ee084cf2"
+  "params_2026-12-24.csv.gz": "108af8c75471ad1a5be455810ec824b633e5ded3",
+  "params_2026-12-28.csv.gz": "2b98c27b62c6c46fe6cc655fafb3b8f6bb10ed52",
+  "params_2026-12-29.csv.gz": "e747095f8ac37f1cf34ec8cd997bf364540a9d50",
+  "params_2026-12-30.csv.gz": "6e8e54121fe5e13d8098cf354d38a9adc679072a"
  }
 }
