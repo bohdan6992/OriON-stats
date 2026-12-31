@@ -1,0 +1,41 @@
+{
+ "days": {
+  "2026-12-23": {
+   "last_session": "2026-12-22",
+   "pairs": 29362,
+   "rules": "64f3de37b292",
+   "sha": "EBF6DFE678B48B4D"
+  },
+  "2026-12-24": {
+   "last_session": "2026-12-23",
+   "pairs": 27428,
+   "rules": "64f3de37b292",
+   "sha": "F1944C8D0E2079B0"
+  },
+  "2026-12-28": {
+   "last_session": "2026-12-24",
+   "pairs": 27001,
+   "rules": "64f3de37b292",
+   "sha": "912E12131C62E56C"
+  },
+  "2026-12-29": {
+   "last_session": "2026-12-28",
+   "pairs": 26671,
+   "rules": "64f3de37b292",
+   "sha": "8B20634FBF864CE3"
+  },
+  "2026-12-30": {
+   "last_session": "2026-12-29",
+   "pairs": 26644,
+   "rules": "64f3de37b292",
+   "sha": "D6355A57E9BA5F5D"
+  },
+  "2026-12-31": {
+   "last_session": "2026-12-30",
+   "pairs": 26866,
+   "rules": "64f3de37b292",
+   "sha": "F773B0D2C254CE1E"
+  }
+ },
+ "version": 1
+}
