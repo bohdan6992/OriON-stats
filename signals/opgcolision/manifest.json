@@ -8,6 +8,8 @@
   "ADUR",
   "ADX",
   "AIFA",
+  "ALLW",
+  "ALSN",
   "AMLP",
   "AMZG",
   "AMZP",
@@ -22,6 +24,8 @@
   "APPX",
   "ASC",
   "ASG",
+  "ATXG",
+  "AVNM",
   "AVUS",
   "AZIO",
   "AZUL",
@@ -34,17 +38,12 @@
   "BGY",
   "BKLC",
   "BLNK",
-  "BMHL",
   "BOAT",
-  "BTCS",
-  "BTCT",
-  "BTOC",
-  "BWLP"
+  "BRRR"
  ],
- "data_through": "2026-12-30",
- "next_session": "2026-12-31",
+ "data_through": "2026-12-31",
+ "next_session": "2027-01-01",
  "files": {
-  "params_2026-01-14.csv.gz": "90c23ef8ff43a6bbc05d3936e2fa1120bc29abf7",
   "params_2026-01-15.csv.gz": "2dc02357b9a9d15f8f8389302ed8c3f49bc49d40",
   "params_2026-01-16.csv.gz": "818a9596ec0f22ac982e2c1ae36f7f21a6c37ddf",
   "params_2026-01-20.csv.gz": "e7336127fe874dccb798a7321d3d7bfe03a4e6ab",
@@ -284,8 +283,9 @@
   "params_2026-12-23.csv.gz": "2d962c79a4abe69f8ea5c206aae297722b2e7f4a",
   "params_2026-12-24.csv.gz": "108af8c75471ad1a5be455810ec824b633e5ded3",
   "params_2026-12-28.csv.gz": "1d1c7c0376b2b204fac273d754dbe1c98cc5545c",
-  "params_2026-12-29.csv.gz": "b5513b7d343a77f76c0d8abe52d9ae0996539bb5",
-  "params_2026-12-30.csv.gz": "f86143f8f403cee378b3d9408e79e42d44067399",
-  "params_2026-12-31.csv.gz": "43a8e732fd34f14a562d7809d1ad7fe82886c812"
+  "params_2026-12-29.csv.gz": "b071cbcb2bc14180f6788fb15ccbfcb53ed1fc8e",
+  "params_2026-12-30.csv.gz": "4d3007c4d7f0194368fbee174512e5587529801d",
+  "params_2026-12-31.csv.gz": "9c02b62d931e40b6e7d6a04d40aa6c924c1057ec",
+  "params_2027-01-01.csv.gz": "2fee93291c5f3e22bbc039633cb4333d9cc0e26d"
  }
 }
